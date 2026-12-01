@@ -16,8 +16,11 @@ jobs:
       artifact-name: Gradle-Libs
       generate-jacoco: true
       send-codecov: true
+      send-github-coverage: true
     secrets:
       codecov-token: ${{ secrets.CODECOV_TOKEN }}
     permissions:
       contents: write
       checks: write
+      code-quality: write
+      pull-requests: read
