@@ -21,3 +21,5 @@ jobs:
     permissions:
       contents: write
       checks: write
+      code-quality: write
+      pull-requests: read
